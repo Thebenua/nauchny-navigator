@@ -1,0 +1,94 @@
+{
+  "med1": {
+    "image": "source_med1",
+    "url": "https://clinica.samsmu.ru/wp-content/uploads/2026/12/31j-800x600.jpg"
+  },
+  "med2": {
+    "image": "source_med2",
+    "url": "https://clinica.samsmu.ru/wp-content/uploads/2026/01/34j-800x600.jpg"
+  },
+  "med3": {
+    "image": "source_med3",
+    "url": "https://clinica.samsmu.ru/wp-content/uploads/2025/07/11j-800x600.jpg"
+  },
+  "poly3": {
+    "image": "source_poly3",
+    "url": "https://samgtu.ru/uploads/thumbs/%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-47eb35662a-a8064311ad6367192420c3d6bf7bd122.jpg"
+  },
+  "poly4": {
+    "image": "source_poly4",
+    "url": "https://samgtu.ru/uploads/thumbs/097f9fc2-3047-4360-b621-c20e3ad4d892-25d80f4413-587cfb4e057570217247d6f01929f2af.jpg"
+  },
+  "poly5": {
+    "image": "source_poly5",
+    "url": "https://samgtu.ru/uploads/thumbs/9a026481-0627-4bfc-922b-2c64773ec125%20%281%29-b3aeb52c52-9a968e3960de4d5ac7fc68557d635e43.jpg"
+  },
+  "poly6": {
+    "image": "source_poly6",
+    "url": "https://samgtu.ru/uploads/thumbs/%D0%9F%D0%BB%D0%B5%D0%BD%D0%BA%D0%B0-d21e7ae2fa-e4bbc48ebd6f605d96a9c51eb622ed9b.jpg"
+  },
+  "poly7": {
+    "image": "source_poly7",
+    "url": "https://samgtu.ru/uploads/thumbs/%D0%9A%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2-e324e9915b-b5139350e4b73e925748eedd160fa914.jpg"
+  },
+  "poly1": {
+    "image": "source_poly1",
+    "url": "https://samgtu.ru/uploads/thumbs/i%20%281%29-21b18417fc-fe7eeadac06b137681c28ee5da3562dc.jpg"
+  },
+  "poly2": {
+    "image": "source_poly2",
+    "url": "https://samgtu.ru/uploads/thumbs/%D0%9F%D0%B0%D0%BD%D1%84%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0-c5bc8c58f6-84f35d8617fd5103f66917ffb3b79397.jpg"
+  },
+  "uni1": {
+    "image": "source_uni1",
+    "url": "https://www.ssau.ru/storage/news/24942/headImage/file_691476079c1db7.31027872.png"
+  },
+  "uni2": {
+    "image": "source_uni2",
+    "url": "https://www.ssau.ru/storage/news/24680/headImage/file_68c25e05e0cb41.27393533.png"
+  },
+  "uni3": {
+    "image": "source_uni3",
+    "url": "https://www.ssau.ru/storage/news/24109/headImage/file_67f633db679f36.65593009.png"
+  },
+  "rss-fb111699": {
+    "image": "source_rss_fb111699",
+    "url": "https://ssau.ru/storage/news/26522/headImage/file_6b190ed52cfdf2.15879446.png"
+  },
+  "rss-14fc90af": {
+    "image": "source_rss_14fc90af",
+    "url": "https://ssau.ru/storage/news/26461/headImage/file_6b126e3746c070.38595417.png"
+  },
+  "rss-e279a0ac": {
+    "image": "source_rss_e279a0ac",
+    "url": "https://ssau.ru/storage/news/26395/headImage/file_6b0404cf61d201.00815900.png"
+  },
+  "rss-d5cce043": {
+    "image": "source_rss_d5cce043",
+    "url": "https://ssau.ru/storage/news/26321/headImage/file_6af55d0f1bba19.62570347.png"
+  },
+  "rss-39a5aa6d": {
+    "image": "source_rss_39a5aa6d",
+    "url": "https://ssau.ru/storage/news/26252/headImage/file_6ae32e0db24115.23606583.png"
+  },
+  "rss-e47bbb27": {
+    "image": "source_rss_e47bbb27",
+    "url": "https://ssau.ru/storage/news/26218/headImage/file_6ad8ca84dd4109.65930586.png"
+  },
+  "rss-eb790b4d": {
+    "image": "source_rss_eb790b4d",
+    "url": "https://ssau.ru/storage/news/26163/headImage/file_6acdffbf51b164.63318855.png"
+  },
+  "rss-1481553d": {
+    "image": "source_rss_1481553d",
+    "url": "https://ssau.ru/storage/news/26147/headImage/file_6ac8ebf0bd9c76.87854877.png"
+  },
+  "rss-2d126b34": {
+    "image": "source_rss_2d126b34",
+    "url": "https://ssau.ru/storage/news/26081/headImage/file_6ab40ce3488c40.54746400.png"
+  },
+  "event-poly1": {
+    "image": "source_event_poly1",
+    "url": "https://samgtu.ru/uploads/conferences/mias/%D0%BC%D0%B8%D0%B0%D1%81%D1%81%D0%B8%D0%BD%D0%B8%D0%B9.png"
+  }
+}
